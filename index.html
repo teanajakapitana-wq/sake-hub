@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAKE.MY.ID — 3D Command Hub &amp; Personal Shortlink Studio</title>
+  <meta name="description" content="Command Hub, Live Cloud Apps, Private AI Gateway & Personal URL Shortener oleh Muhammad Ma'mun, S.Sos.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/sake.v1.css?v=1.0.0">
+</head>
+<body>
+  <!-- Ambient 3D Floating Orbs -->
+  <div class="orb-stage" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+  </div>
+
+  <div class="shell">
+    <!-- 3D Beveled Topbar -->
+    <header class="topbar card-3d">
+      <a href="/" class="brand">
+        <div class="emblem-3d">⚡</div>
+        <div>
+          <div class="brand-name">SAKE<span>.MY.ID</span></div>
+          <div class="brand-sub">PERSONAL CLOUD &amp; SHORTLINK HUB</div>
+        </div>
+      </a>
+
+      <div class="topbar-right">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>CLOUD NODES ONLINE</span>
+        </div>
+        <button type="button" id="openAdminBtn" class="btn-3d btn-cyan">
+          <span>🔒 Shortlink Studio</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Command Deck -->
+    <section class="hero-grid">
+      <div class="hero-card card-3d">
+        <div class="eyebrow">OPERATOR ECOSYSTEM • DIRECT GATEWAY</div>
+        <h1>Satu Domain Pendek buat <span>Semua App, AI &amp; Shortlink</span>.</h1>
+        <p class="hero-desc">
+          Pusat kendali aplikasi web produksi, server LLM privat, ekstensi kreator, dan pemendek tautan cepat milik
+          <strong>Muhammad Ma'mun</strong>.
+        </p>
+
+        <!-- Quick Slug Jump Bar -->
+        <form id="quickJumpForm" class="jump-bar" autocomplete="off">
+          <div class="jump-prefix">sake.my.id/</div>
+          <input type="text" id="quickSlugInput" placeholder="ketik slug (misal: cv, inv, ai, tools, github)..." aria-label="Slug shortlink">
+          <button type="submit" class="btn-3d btn-blue">🚀 Buka</button>
+        </form>
+
+        <div class="hero-actions">
+          <a href="https://cv.sake.my.id" target="_blank" rel="noopener" class="btn-3d btn-emerald">📄 CV Builder Pro</a>
+          <a href="https://inv.sake.my.id" target="_blank" rel="noopener" class="btn-3d btn-violet">🧾 Invoice &amp; Quotation</a>
+          <a href="https://mamundigitaltools.online" target="_blank" rel="noopener" class="btn-3d btn-dark">🛠️ 18-in-1 Digital Tools</a>
+          <a href="https://github.com/teanajakapitana-wq" target="_blank" rel="noopener" class="btn-3d btn-dark">🐙 GitHub (20+ Repo)</a>
+        </div>
+      </div>
+
+      <!-- 3D Tactile Telemetry Stack -->
+      <div class="stats-stack">
+        <div class="stat-card card-3d">
+          <div class="stat-icon icon-cyan">🌐</div>
+          <div>
+            <div class="stat-label">LIVE CLOUD APPS</div>
+            <div class="stat-value" id="statNodes">4</div>
+            <div class="stat-hint">cv • inv • ai • tools</div>
+          </div>
+        </div>
+        <div class="stat-card card-3d">
+          <div class="stat-icon icon-violet">🔗</div>
+          <div>
+            <div class="stat-label">ACTIVE SHORTLINKS</div>
+            <div class="stat-value" id="statLinks">7</div>
+            <div class="stat-hint">Instant 302 + Offline QR</div>
+          </div>
+        </div>
+        <div class="stat-card card-3d">
+          <div class="stat-icon icon-emerald">⚡</div>
+          <div>
+            <div class="stat-label">TOTAL REDIRECT CLICKS</div>
+            <div class="stat-value" id="statClicks">0</div>
+            <div class="stat-hint">Zero cold-start edge</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Primary Subdomain Ecosystem -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">SUBDOMAIN &amp; PRODUCTION SUITE</div>
+          <h2>Ekosistem Aplikasi Live</h2>
+        </div>
+        <span class="pill-tag">3D TACTILE EDITION</span>
+      </div>
+
+      <div class="app-grid">
+        <article class="app-card card-3d">
+          <div class="app-card-top">
+            <div class="app-icon icon-cyan">📄</div>
+            <span class="badge badge-cyan">cv.sake.my.id</span>
+          </div>
+          <h3>CV Builder Pro</h3>
+          <p>Studio pembuat CV ATS-friendly &amp; eksekutif dengan mesin skor ATS real-time (0–100), pencocok keyword lowongan, dan 4 template A4 vektor siap cetak PDF.</p>
+          <div class="app-card-actions">
+            <a href="https://cv.sake.my.id" target="_blank" rel="noopener" class="btn-3d btn-cyan btn-sm">🚀 Buka Aplikasi</a>
+            <button type="button" class="btn-3d btn-dark btn-sm" data-qr-url="https://cv.sake.my.id" data-qr-title="CV Builder Pro">🔳 QR</button>
+          </div>
+        </article>
+
+        <article class="app-card card-3d">
+          <div class="app-card-top">
+            <div class="app-icon icon-emerald">🧾</div>
+            <span class="badge badge-emerald">inv.sake.my.id</span>
+          </div>
+          <h3>Invoice &amp; Quotation Pro</h3>
+          <p>Generator Penawaran Harga, Invoice &amp; Kwitansi A4 vektor: konversi 1-klik Quotation → Invoice, hitung otomatis PPN/PPh 23/Materai/DP, dan Terbilang ID/EN.</p>
+          <div class="app-card-actions">
+            <a href="https://inv.sake.my.id" target="_blank" rel="noopener" class="btn-3d btn-emerald btn-sm">🚀 Buka Aplikasi</a>
+            <button type="button" class="btn-3d btn-dark btn-sm" data-qr-url="https://inv.sake.my.id" data-qr-title="Invoice & Quotation Pro">🔳 QR</button>
+          </div>
+        </article>
+
+        <article class="app-card card-3d">
+          <div class="app-card-top">
+            <div class="app-icon icon-violet">🧠</div>
+            <span class="badge badge-violet">ai.sake.my.id</span>
+          </div>
+          <h3>Private AI Server (L4 24GB)</h3>
+          <p>Gateway Cloudflare Zero Trust ke server Ollama Gemma 3 27B &amp; Open WebUI di GPU NVIDIA L4 dengan riwayat chat tersimpan aman di Google Drive.</p>
+          <div class="app-card-actions">
+            <a href="https://ai.sake.my.id" target="_blank" rel="noopener" class="btn-3d btn-violet btn-sm">🚀 Buka AI WebUI</a>
+            <button type="button" class="btn-3d btn-dark btn-sm" data-qr-url="https://ai.sake.my.id" data-qr-title="Private AI Server">🔳 QR</button>
+          </div>
+        </article>
+
+        <article class="app-card card-3d">
+          <div class="app-card-top">
+            <div class="app-icon icon-amber">🛠️</div>
+            <span class="badge badge-amber">mamundigitaltools.online</span>
+          </div>
+          <h3>Mamun Digital Tools (18-in-1)</h3>
+          <p>Suite 18 perkakas instan di browser: JSON/CSV, Offline QR ISO-18004, WebP Compressor, WA Link Preview, Regex ID, Kalkulator Pajak &amp; Kwitansi Digital.</p>
+          <div class="app-card-actions">
+            <a href="https://mamundigitaltools.online" target="_blank" rel="noopener" class="btn-3d btn-amber btn-sm">🚀 Buka 18 Tools</a>
+            <button type="button" class="btn-3d btn-dark btn-sm" data-qr-url="https://mamundigitaltools.online" data-qr-title="Mamun Digital Tools">🔳 QR</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Public Shortlinks -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">FAST 4-LETTER SHORTENER</div>
+          <h2>Shortlink Publik Pilihan</h2>
+        </div>
+        <button type="button" id="createLinkCta" class="btn-3d btn-dark btn-sm">➕ Buat Shortlink Baru</button>
+      </div>
+
+      <div id="publicLinksGrid" class="shortlink-grid">
+        <!-- Rendered dynamically from /api/public -->
+      </div>
+    </section>
+
+    <!-- Creator & Open-Source Showcase -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">CREATOR &amp; AUTOMATION ARSENAL</div>
+          <h2>Rilis Ekstensi &amp; Open Source</h2>
+        </div>
+      </div>
+      <div class="arsenal-grid">
+        <a href="https://github.com/teanajakapitana-wq/hookforge-chrome-ext" target="_blank" rel="noopener" class="arsenal-card card-3d">
+          <span class="badge badge-cyan">CHROME WEB STORE</span>
+          <b>⚡ HookForge AI (Manifest V3)</b>
+          <p>Ubah halaman web &amp; transkrip YouTube jadi 5 viral hooks, skrip Shorts/Reels, utas X, dan ekspor Markdown Obsidian langsung dari Side Panel.</p>
+        </a>
+        <a href="https://github.com/teanajakapitana-wq/n3on-clipper-studio" target="_blank" rel="noopener" class="arsenal-card card-3d">
+          <span class="badge badge-violet">VIDEO AI</span>
+          <b>🎬 N3ON Clipper &amp; YT Factory</b>
+          <p>Mesin pemotong video vertikal otomatis, auto-caption presisi, serta pipeline produksi konten kreator multi-akun.</p>
+        </a>
+        <a href="https://github.com/teanajakapitana-wq" target="_blank" rel="noopener" class="arsenal-card card-3d">
+          <span class="badge badge-emerald">20+ REPOSITORIES</span>
+          <b>🐙 GitHub @teanajakapitana-wq</b>
+          <p>Koleksi lengkap source code aplikasi web, ekstensi browser, desktop automation, TTS Bahasa Indonesia, dan sistem informasi sekolah.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer card-3d">
+      <div>
+        <strong>SAKE.MY.ID</strong> • Personal Cloud Command Hub &amp; High-Speed Shortlink Engine
+      </div>
+      <div class="credit-line">
+        Developed by <strong>Muhammad Ma'mun, S.Sos</strong>
+      </div>
+    </footer>
+  </div>
+
+  <!-- QR Vector Studio Modal -->
+  <div id="qrModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal-card card-3d qr-modal-card">
+      <div class="modal-head">
+        <div>
+          <div class="eyebrow">OFFLINE ISO-18004 VECTOR QR</div>
+          <h3 id="qrModalTitle">QR Code Shortlink</h3>
+        </div>
+        <button type="button" class="close-btn" data-close-modal="qrModal" aria-label="Tutup">✕</button>
+      </div>
+      <div id="qrPreviewBox" class="qr-preview-box"></div>
+      <div id="qrUrlLabel" class="qr-url-label"></div>
+      <div class="modal-actions">
+        <button type="button" id="downloadQrPngBtn" class="btn-3d btn-cyan btn-sm">⬇️ Download PNG (1024px)</button>
+        <button type="button" id="downloadQrSvgBtn" class="btn-3d btn-dark btn-sm">⬇️ Download SVG</button>
+        <button type="button" id="copyQrUrlBtn" class="btn-3d btn-emerald btn-sm">📋 Salin URL</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Shortlink Studio Modal -->
+  <div id="adminModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-card card-3d admin-modal-card">
+      <div class="modal-head">
+        <div>
+          <div class="eyebrow">OPERATOR ACCESS ONLY</div>
+          <h3 id="adminModalTitle">🔒 Sake Shortlink Studio</h3>
+        </div>
+        <button type="button" class="close-btn" data-close-modal="adminModal" aria-label="Tutup">✕</button>
+      </div>
+
+      <!-- Login View (STRICT: Zero password hints!) -->
+      <div id="adminLoginView">
+        <p class="muted-note">Masukkan password Admin Operator untuk membuat, mengedit, atau melihat analitik shortlink <code>sake.my.id</code>.</p>
+        <form id="adminLoginForm" class="stack-form">
+          <label class="field-group">
+            <span>Password Admin</span>
+            <input type="password" id="adminPassInput" placeholder="Masukkan password admin" required autocomplete="current-password">
+          </label>
+          <div id="adminLoginError" class="alert-error hidden"></div>
+          <button type="submit" class="btn-3d btn-cyan full-btn">🔓 Masuk Shortlink Studio</button>
+        </form>
+        <div class="credit-line login-credit">Developed by <strong>Muhammad Ma'mun, S.Sos</strong></div>
+      </div>
+
+      <!-- Authenticated Studio View -->
+      <div id="adminStudioView" class="hidden">
+        <form id="linkEditorForm" class="editor-panel">
+          <div class="editor-head">
+            <b id="editorModeTitle">➕ Buat / Update Shortlink</b>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" id="waHelperBtn" class="btn-3d btn-emerald btn-xs">💬 Generator Link WA</button>
+              <button type="button" id="resetEditorBtn" class="btn-3d btn-dark btn-xs">Reset Form</button>
+            </div>
+          </div>
+
+          <!-- Optional WA Helper Row -->
+          <div id="waHelperBox" class="wa-helper-box hidden">
+            <input type="text" id="waPhoneInput" placeholder="Nomor WA (0812xxxx / 62812xxxx)">
+            <input type="text" id="waTextInput" placeholder="Pesan otomatis (opsional)">
+            <button type="button" id="applyWaBtn" class="btn-3d btn-emerald btn-xs">Terapkan ke URL</button>
+          </div>
+
+          <div class="form-grid-2">
+            <label class="field-group">
+              <span>Slug Pendek (kosongkan = acak)</span>
+              <div class="slug-input-wrap">
+                <span>sake.my.id/</span>
+                <input type="text" id="linkSlugInput" placeholder="promo-desember" maxlength="48">
+              </div>
+            </label>
+            <label class="field-group">
+              <span>Judul / Label</span>
+              <input type="text" id="linkTitleInput" placeholder="Misal: Katalog Produk Digital" maxlength="110">
+            </label>
+          </div>
+
+          <label class="field-group">
+            <span>URL Tujuan (https://...)</span>
+            <input type="url" id="linkUrlInput" placeholder="https://..." required>
+          </label>
+
+          <div class="form-grid-3">
+            <label class="field-group">
+              <span>Badge</span>
+              <input type="text" id="linkBadgeInput" placeholder="SHORT" maxlength="14" value="SHORT">
+            </label>
+            <label class="field-group">
+              <span>Kategori</span>
+              <select id="linkCategoryInput">
+                <option value="general">General</option>
+                <option value="app">Web App</option>
+                <option value="ai">AI / Bot</option>
+                <option value="creator">Creator / Produk</option>
+                <option value="profile">Kontak / Sosmed</option>
+              </select>
+            </label>
+            <label class="check-card">
+              <input type="checkbox" id="linkFeaturedInput">
+              <span>Tampilkan di Hub Publik</span>
+            </label>
+          </div>
+
+          <div id="linkFormFeedback" class="alert-error hidden"></div>
+          <button type="submit" class="btn-3d btn-cyan full-btn">💾 Simpan Shortlink</button>
+        </form>
+
+        <div class="admin-toolbar">
+          <b id="adminCountLabel">Daftar Semua Shortlink</b>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="exportLinksBtn" class="btn-3d btn-dark btn-xs">⬇️ Backup JSON</button>
+            <button type="button" id="togglePwPanelBtn" class="btn-3d btn-dark btn-xs">🔑 Ganti Password</button>
+            <button type="button" id="adminLogoutBtn" class="btn-3d btn-danger btn-xs">Keluar</button>
+          </div>
+        </div>
+
+        <!-- Change Password Panel -->
+        <form id="changePwForm" class="wa-helper-box hidden">
+          <input type="password" id="currPwInput" placeholder="Password saat ini" required>
+          <input type="password" id="newPwInput" placeholder="Password baru (min 8 karakter)" minlength="8" required>
+          <button type="submit" class="btn-3d btn-violet btn-xs">Simpan Password</button>
+        </form>
+
+        <div id="adminLinksList" class="admin-links-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/qr.v1.js?v=1.0.0"></script>
+  <script src="/assets/sake.v1.js?v=1.0.0"></script>
+</body>
+</html>
