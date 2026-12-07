@@ -1,0 +1,15 @@
+{
+  "name": "sake-hub",
+  "version": "1.0.0",
+  "description": "SAKE.MY.ID — Classic 3D Tactile Personal Cloud Command Hub, Offline Vector QR & High-Speed URL Shortener (PHP 8 LiteSpeed + Node.js 22 Parity Server)",
+  "author": "Muhammad Ma'mun, S.Sos",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/hub.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

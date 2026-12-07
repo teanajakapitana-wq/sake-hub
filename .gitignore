@@ -1,0 +1,5 @@
+node_modules/
+site/data/*.json
+site/data/*.tmp
+.env
+*.log
