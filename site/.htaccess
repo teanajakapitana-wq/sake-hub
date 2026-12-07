@@ -1,4 +1,5 @@
 Options -Indexes
+DirectorySlash Off
 RewriteEngine On
 
 # Block direct access to data directory and internal PHP helper
@@ -9,9 +10,11 @@ RewriteRule ^store\.php$ - [F,L]
 RewriteCond %{REQUEST_URI} ^/api(/|$)
 RewriteRule ^api/?(.*)$ api.php?route=$1 [QSA,L]
 
-# Serve existing static files directly
-RewriteCond %{REQUEST_FILENAME} -f [OR]
-RewriteCond %{REQUEST_FILENAME} -d
+# Explicit root -> index.html
+RewriteRule ^$ index.html [L]
+
+# Serve existing static files directly (ignore directories like /cv and /inv subdomain roots)
+RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 
 # Route shortlink slugs (/slug) to go.php
